@@ -1,0 +1,104 @@
+{
+  "intents": [
+    {
+      "tag": "KG Hospital, Coimbatore",
+      "location": [11.0168, 76.9558],
+      "Address": "5, Government Arts College Rd, Opposite Court, Coimbatore, Tamil Nadu 641018"
+    },
+    {
+      "tag": "PSG Hospitals, Coimbatore",
+      "location": [11.0166, 76.9852],
+      "Address": "Peelamedu, Avinashi Road, Coimbatore, Tamil Nadu 641004"
+    },
+    {
+      "tag": "Ganga Hospital, Coimbatore",
+      "location": [11.0245, 76.9762],
+      "Address": "313, Mettupalayam Road, Saibaba Colony, Coimbatore, Tamil Nadu 641043"
+    },
+    {
+      "tag": "KMCH (Kovai Medical Center and Hospital), Coimbatore",
+      "location": [11.0306, 77.0436],
+      "Address": "3209, Avinashi Road, Coimbatore, Tamil Nadu 641014"
+    },
+    {
+      "tag": "Sri Ramakrishna Hospital, Coimbatore",
+      "location": [11.0184, 76.9725],
+      "Address": "395, Sarojini Naidu Rd, Sidhapudur, Coimbatore, Tamil Nadu 641044"
+    },
+    {
+      "tag": "Royal Care Super Speciality Hospital, Coimbatore",
+      "location": [11.0267, 76.9125],
+      "Address": "Neelambur, Coimbatore, Tamil Nadu 641062"
+    },
+    {
+      "tag": "Kovai Medical Center City Center, Coimbatore",
+      "location": [11.0146, 76.9562],
+      "Address": "100 Feet Road, Tatabad, Coimbatore, Tamil Nadu 641012"
+    },
+    {
+      "tag": "Vedanayagam Hospital, Coimbatore",
+      "location": [11.0218, 76.9594],
+      "Address": "7/22, Puliakulam Rd, Coimbatore, Tamil Nadu 641045"
+    },
+    {
+      "tag": "Aravind Eye Hospital, Coimbatore",
+      "location": [11.0205, 76.9733],
+      "Address": "Avinashi Rd, Peelamedu, Coimbatore, Tamil Nadu 641014"
+    },
+    {
+      "tag": "Sankara Eye Hospital, Coimbatore",
+      "location": [11.0291, 77.0128],
+      "Address": "Sathy Rd, Coimbatore, Tamil Nadu 641035"
+    },
+    {
+      "tag": "Coimbatore Medical College and Hospital",
+      "location": [11.0297, 77.0125],
+      "Address": "Avinashi Rd, Peelamedu, Coimbatore, Tamil Nadu 641014"
+    },
+    {
+      "tag": "Sri Ramakrishna Dental College & Hospital",
+      "location": [11.0284, 76.9452],
+      "Address": "SNR Sons Charitable Trust, B.K. Pudur, Coimbatore, Tamil Nadu 641105"
+    },
+    {
+      "tag": "Kovai Kidney Centre & Hospital",
+      "location": [11.0241, 76.9754],
+      "Address": "738-B, Puliakulam Road, Coimbatore, Tamil Nadu 641045"
+    },
+    {
+      "tag": "Lotus Eye Hospital and Institute",
+      "location": [11.0275, 77.0021],
+      "Address": "Avinashi Rd, Peelamedu, Coimbatore, Tamil Nadu 641014"
+    },
+    {
+      "tag": "E.S.I Hospital, Coimbatore",
+      "location": [11.0288, 76.9546],
+      "Address": "Varadharajapuram, Singanallur, Coimbatore, Tamil Nadu 641015"
+    },
+    {
+      "tag": "K.G. Heart Centre",
+      "location": [11.0175, 76.9547],
+      "Address": "KG Hospital Campus, Arts College Rd, Coimbatore, Tamil Nadu 641018"
+    },
+    {
+      "tag": "Medwin Hospital, Coimbatore",
+      "location": [11.0139, 76.9684],
+      "Address": "No 21, Periasamy Rd, RS Puram, Coimbatore, Tamil Nadu 641002"
+    },
+    {
+      "tag": "Green Hospital, Coimbatore",
+      "location": [11.0333, 76.9677],
+      "Address": "Sundarapuram, Coimbatore, Tamil Nadu 641024"
+    },
+    {
+      "tag": "NG Hospital, Coimbatore",
+      "location": [11.0221, 76.9738],
+      "Address": "Coimbatore-NG Hospital, Sidhapudur, Tamil Nadu 641044"
+    },
+    {
+      "tag": "Ashwin Hospital, Coimbatore",
+      "location": [11.0198, 76.9691],
+      "Address": "1, Nanjundapuram Rd, Ramanathapuram, Coimbatore, Tamil Nadu 641045"
+    }
+  ]
+}
